@@ -4,7 +4,7 @@ This Wiki will help you understand how this API works and how you can interact w
 
 # API Endpoints
 
-    1. /student/register
+    1. [/student/register](https://github.com/coer-portal/coer-portal-api/wiki/student-register)
     2. /student/login
     3. /student/full/:id
     4. /student/logout

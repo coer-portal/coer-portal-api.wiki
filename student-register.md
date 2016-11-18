@@ -43,12 +43,12 @@ In cases when it fails to register successfully
 
 * Error Occurs in saving information to db: ```{"error":true,"errorDesc":"Error occured while saving information to database","registerStatus":'700E',"deviceID":deviceID}```
 
-* Error Occured in Validation: {error:"Invalid "+invalidKEYSSTRING,keys:invalidKeys,registerStatus:'100E'}
+* Error Occured in Validation: ```{error:"Invalid "+invalidKEYSSTRING,keys:invalidKeys,registerStatus:'100E'}```
 
-* Error in connecting to College DB: {error:"Trouble connecting to attendance database",errorCode:503,registerStatus:'1000E'}
+* Error in connecting to College DB: ```{error:"Trouble connecting to attendance database",errorCode:503,registerStatus:'1000E'}```
 
-* Invalid ID: {error:true,errorCode:404,registerStatus:'400E'} 
+* Invalid ID: ```{error:true,errorCode:404,registerStatus:'400E'}```
 
-* Student Already Registered: {"registerStatus": "800E","deviceID": deviceID}
+* Student Already Registered: ```{"registerStatus": "800E","deviceID": deviceID}```
 
 * Unauthorized! if authkey is wrong: ```Status Code: 404, "<h1>Error 401: Unauthorized</h1>"```

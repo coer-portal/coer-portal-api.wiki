@@ -51,4 +51,4 @@ In cases when it fails to register successfully
 
 * Student Already Registered: ```{"registerStatus": "800E","deviceID": deviceID}```
 
-* Unauthorized! if authkey is wrong: ```Status Code: 404, "<h1>Error 401: Unauthorized</h1>"```
+* Unauthorized! if authkey is wrong: ```Status Code: 401, "<h1>Error 401: Unauthorized</h1>"```
